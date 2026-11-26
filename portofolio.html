@@ -1,206 +1,176 @@
-
 <!DOCTYPE html>
 <html lang="id">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="Kumpulan proyek ItsKyyDev.">
-    <meta name="theme-color" content="#08091b">
-
-    <title>Portfolio | ItsKyyDev</title>
-    <link rel="icon" href="icon.jpg">
-    <link rel="stylesheet" href="portofolio.css">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#080b14">
+  <meta name="description" content="Selected projects and engineering work by ItsKyyDev.">
+  <title>Projects — ItsKyyDev</title>
+  <link rel="icon" href="icon.jpg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="portofolio.css">
+  <script src="portofolio.js" defer></script>
 </head>
 <body>
-    <video class="background-video" autoplay muted loop playsinline aria-hidden="true">
-        <source src="bekgron.mp4" type="video/mp4">
-    </video>
-
-    <header class="site-header">
-        <div class="header-inner">
-            <a href="index.html" class="back-btn">← Home</a>
-
-            <div class="page-heading">
-                <p class="eyebrow">ITSKYYDEV / PROJECTS</p>
-                <h1>My Portfolio</h1>
-                <p class="header-description">
-                    my project guah.
-                </p>
-                <span class="project-count">04 PROJECTS</span>
-            </div>
-        </div>
+  <div class="ambient ambient-one" aria-hidden="true"></div>
+  <div class="ambient ambient-two" aria-hidden="true"></div>
+  <div class="site-shell">
+    <header class="topbar">
+      <a class="brand" href="index.html" aria-label="ItsKyyDev home">ITSKYY<span>DEV</span><i>.</i></a>
+      <nav class="nav-links" aria-label="Main navigation">
+        <a href="index.html">Home</a>
+        <a class="active" href="#projects">Projects</a>
+        <a href="#about">About</a>
+      </nav>
+      <a class="top-cta" href="mailto:itskyydev@gmail.com">LET'S CONNECT <span>↗</span></a>
+      <button class="menu-toggle" type="button" aria-label="Open navigation" aria-expanded="false">
+        <span></span><span></span>
+      </button>
     </header>
 
-    <main class="portfolio-container">
-        <section class="project-grid" aria-label="Daftar proyek">
+    <main>
+      <section class="hero">
+        <div class="hero-copy">
+          <p class="eyebrow"><span class="status-dot"></span> COMPUTER ENGINEERING / PROJECT ARCHIVE</p>
+          <h1>BUILDING<br><span class="gradient-text">SYSTEMS</span><br>BEYOND LIMITS<span class="cursor">_</span></h1>
+          <p class="hero-description">A collection of experiments, academic work, and things I've built while exploring technology — from web applications to electronics and digital systems.</p>
+          <div class="hero-actions">
+            <a class="button button-primary" href="#projects">EXPLORE PROJECTS <span>↓</span></a>
+            <a class="button button-ghost" href="index.html">BACK TO HOME <span>↗</span></a>
+          </div>
+        </div>
+        <div class="hero-visual" aria-label="Decorative engineering interface">
+          <div class="visual-top"><span>SYS.ARCHIVE / 2026</span><span class="live-indicator">● ONLINE</span></div>
+          <div class="orbit orbit-large"></div>
+          <div class="orbit orbit-small"></div>
+          <div class="core"><span>KY</span></div>
+          <div class="crosshair crosshair-a"></div><div class="crosshair crosshair-b"></div>
+          <div class="visual-coordinates">07° 16' S<br>112° 45' E</div>
+          <div class="visual-index">FIG. 001 — ENGINEERING MINDSET</div>
+        </div>
+        <div class="hero-bottom"><span>SCROLL TO EXPLORE</span><span class="scroll-line"></span><span>01 / 04</span></div>
+      </section>
 
-        
-            <!-- PROJECT 1 -->
-            <article class="project-card">
-                <div class="project-image">
-                    <img src="facemist.jpeg"
-                         alt="Web facemist"
-                         loading="lazy">
-                </div>
+      <section class="project-section" id="projects">
+        <div class="section-heading">
+          <div>
+            <p class="eyebrow">01 — SELECTED WORK</p>
+            <h2>PROJECT<span class="gradient-text">_ARCHIVE</span></h2>
+          </div>
+          <p class="section-note">A closer look at the things I've designed, developed, and learned from.</p>
+        </div>
 
-                <div class="project-content">
-                    <span class="project-category">WEB APPLICATION</span>
-                    <h2>FaceMist</h2>
-                    <p>
-                        Aplikasi web sederhana untuk pembelian masker wajah.
-                    </p>
+        <div class="filter-bar" role="group" aria-label="Filter projects">
+          <button class="filter-btn active" data-filter="all" type="button">ALL <span>06</span></button>
+          <button class="filter-btn" data-filter="web" type="button">WEB</button>
+          <button class="filter-btn" data-filter="electronics" type="button">ELECTRONICS</button>
+          <button class="filter-btn" data-filter="logic" type="button">LOGIC DESIGN</button>
+          <button class="filter-btn" data-filter="software" type="button">SOFTWARE</button>
+        </div>
 
-                    <div class="project-footer">
-                        <span class="project-type">Web Project</span>
-                        <a class="project-link"
-                           href="https://itskyydev.github.io/FaceMist1"
-                           target="_blank"
-                           rel="noopener noreferrer">
-                            GitHub ↗
-                        </a>
-                    </div>
-                </div>
-            </article>
+        <div class="project-grid">
+          <article class="project-card project-featured" data-category="web"
+            data-title="FaceMist"
+            data-category-label="WEB APPLICATION"
+            data-description="A simple web application concept for browsing and purchasing face masks. This project is part of my exploration of building user-facing web experiences."
+            data-stack="Web development"
+            data-status="Personal web project"
+            data-image="facemist.jpeg"
+            data-link="https://itskyydev.github.io/FaceMist1"
+            data-link-label="OPEN LIVE PROJECT">
+            <div class="card-media"><img src="facemist.jpeg" alt="FaceMist web application preview" loading="lazy"><span class="media-index">PROJECT / 001</span><span class="media-arrow">↗</span></div>
+            <div class="card-body"><div class="card-meta"><span>WEB APPLICATION</span><span>01 / 06</span></div><h3>FaceMist</h3><p>A simple web application for a face-mask shopping experience.</p><div class="card-bottom"><span class="tag">WEB PROJECT</span><button class="details-button" type="button">VIEW DETAILS <span>↗</span></button></div></div>
+          </article>
 
-            <!-- PROJECT 2 -->
-            <article class="project-card project-card--encoder">
-                <div class="project-image">
-                    <img src="encoder.jpeg"
-                         alt="Dokumentasi rangkaian encoder 10 input"
-                         loading="lazy">
-                </div>
+          <article class="project-card" data-category="logic"
+            data-title="10-Input Encoder"
+            data-category-label="LOGIC DESIGN"
+            data-description="A 10-input encoder circuit developed for a Logic Circuits course project. The project explores digital logic design and the conversion of input states into encoded outputs."
+            data-stack="Digital logic"
+            data-status="Academic project"
+            data-image="encoder.jpeg">
+            <div class="card-media"><img src="encoder.jpeg" alt="10-input encoder circuit documentation" loading="lazy"><span class="media-index">PROJECT / 002</span><span class="media-arrow">↗</span></div>
+            <div class="card-body"><div class="card-meta"><span>LOGIC DESIGN</span><span>02 / 06</span></div><h3>10-Input Encoder</h3><p>A digital encoder circuit built for a Logic Circuits course project.</p><div class="card-bottom"><span class="tag">ACADEMIC PROJECT</span><button class="details-button" type="button">VIEW DETAILS <span>↗</span></button></div></div>
+          </article>
 
-                <div class="project-content">
-                    <span class="project-category">LOGIC DESIGN</span>
-                    <h2>Encoder 10 Input</h2>
-                    <p>
-                        Rangkaian encoder dengan 10 input yang dibuat
-                        untuk proyek mata kuliah Rangkaian Logika.
-                    </p>
+          <article class="project-card" data-category="electronics"
+            data-title="Multi-Output Power Supply"
+            data-category-label="ELECTRONICS"
+            data-description="A power-supply assembly project with selectable 6V, 9V, and 12V outputs, developed as part of an Electrical Measurement Workshop."
+            data-stack="Power electronics · Measurement"
+            data-status="Academic project"
+            data-image="psu.jpeg">
+            <div class="card-media"><img src="psu.jpeg" alt="Multi-output power supply project" loading="lazy"><span class="media-index">PROJECT / 003</span><span class="media-arrow">↗</span></div>
+            <div class="card-body"><div class="card-meta"><span>ELECTRONICS</span><span>03 / 06</span></div><h3>Multi-Output PSU</h3><p>A power supply assembly with 6V, 9V, and 12V output options.</p><div class="card-bottom"><span class="tag">ACADEMIC PROJECT</span><button class="details-button" type="button">VIEW DETAILS <span>↗</span></button></div></div>
+          </article>
 
-                    <div class="project-footer">
-                        <span class="project-type">Academic Project</span>
-                    </div>
-                </div>
-            </article>
+          <article class="project-card" data-category="software"
+            data-title="Campus Facility Issue Reporter"
+            data-category-label="DESKTOP APPLICATION"
+            data-description="A desktop application concept for reporting and managing damaged campus facilities. The project was developed using C# and Windows Forms."
+            data-stack="C# · Windows Forms"
+            data-status="Academic project"
+            data-image="sislap.jpeg"
+            data-link="https://github.com/ItsKyyDev/Sistem-Laporan-Kerusakan-Fasilitas"
+            data-link-label="VIEW SOURCE CODE">
+            <div class="card-media"><img src="sislap.jpeg" alt="Campus facility issue reporting application" loading="lazy"><span class="media-index">PROJECT / 004</span><span class="media-arrow">↗</span></div>
+            <div class="card-body"><div class="card-meta"><span>DESKTOP APPLICATION</span><span>04 / 06</span></div><h3>Campus Facility Reporter</h3><p>A desktop application for reporting and managing campus facility issues.</p><div class="card-bottom"><span class="tag">C# / WINFORMS</span><button class="details-button" type="button">VIEW DETAILS <span>↗</span></button></div></div>
+          </article>
 
-            <!-- PROJECT 3 -->
-            <article class="project-card">
-                <div class="project-image">
-                    <img src="psu.jpeg"
-                         alt="Dokumentasi power supply rakitan"
-                         loading="lazy">
-                </div>
+          <article class="project-card" data-category="web"
+            data-title="Binary–Decimal Converter"
+            data-category-label="WEB APPLICATION"
+            data-description="A lightweight web tool for converting binary and decimal numbers. The project focuses on a straightforward interface and immediate conversion feedback."
+            data-stack="Web development"
+            data-status="Personal web project"
+            data-image="konvert.jpeg"
+            data-link="https://itskyydev.github.io/convert"
+            data-link-label="OPEN LIVE PROJECT">
+            <div class="card-media"><img src="konvert.jpeg" alt="Binary and decimal converter interface" loading="lazy"><span class="media-index">PROJECT / 005</span><span class="media-arrow">↗</span></div>
+            <div class="card-body"><div class="card-meta"><span>WEB APPLICATION</span><span>05 / 06</span></div><h3>Binary–Decimal Converter</h3><p>A simple utility for converting binary and decimal values.</p><div class="card-bottom"><span class="tag">WEB PROJECT</span><button class="details-button" type="button">VIEW DETAILS <span>↗</span></button></div></div>
+          </article>
 
-                <div class="project-content">
-                    <span class="project-category">ELECTRONICS</span>
-                    <h2>Power Supply 6V / 9V / 12V</h2>
-                    <p>
-                        Proyek perakitan catu daya dengan beberapa
-                        pilihan tegangan keluaran untuk mata kuliah
-                        Workshop Pengukuran Listrik.
-                    </p>
+          <article class="project-card" data-category="web"
+            data-title="Basic Calculator"
+            data-category-label="WEB APPLICATION"
+            data-description="A basic browser-based calculator for common arithmetic operations. A small project for practicing interface structure and JavaScript interaction."
+            data-stack="HTML · CSS · JavaScript"
+            data-status="Personal web project"
+            data-image="calc.jpeg"
+            data-link="https://itskyydev.github.io/Calculator"
+            data-link-label="OPEN LIVE PROJECT">
+            <div class="card-media"><img src="calc.jpeg" alt="Basic calculator application" loading="lazy"><span class="media-index">PROJECT / 006</span><span class="media-arrow">↗</span></div>
+            <div class="card-body"><div class="card-meta"><span>WEB APPLICATION</span><span>06 / 06</span></div><h3>Basic Calculator</h3><p>A browser-based calculator for everyday arithmetic operations.</p><div class="card-bottom"><span class="tag">HTML / CSS / JS</span><button class="details-button" type="button">VIEW DETAILS <span>↗</span></button></div></div>
+          </article>
+        </div>
+        <p class="empty-state" hidden>No projects found in this category.</p>
+      </section>
 
-                    <div class="project-footer">
-                        <span class="project-type">Academic Project</span>
-                    </div>
-                </div>
-            </article>
-
-            <!-- PROJECT 4 -->
-            <article class="project-card">
-                <div class="project-image">
-                    <img src="sislap.jpeg"
-                         alt="Sistem Pelaporan Kerusakan Fasilitas Kampus"
-                         loading="lazy">
-                </div>
-
-                <div class="project-content">
-                    <span class="project-category">DESKTOP APPLICATION</span>
-                    <h2>Sistem Pelaporan Kerusakan Fasilitas Kampus</h2>
-                    <p>
-                        Aplikasi untuk membantu proses pelaporan
-                        dan pengelolaan kerusakan fasilitas kampus.
-                    </p>
-
-                    <div class="project-footer">
-                        <span class="project-type">C# / WinForms</span>
-                        <a class="project-link"
-                           href="https://github.com/ItsKyyDev/Sistem-Laporan-Kerusakan-Fasilitas"
-                           target="_blank"
-                           rel="noopener noreferrer">
-                            GitHub ↗
-                        </a>
-                    </div>
-                </div>
-            </article>
-
-            <!-- PROJECT 5 -->
-            <article class="project-card">
-                <div class="project-image">
-                    <img src="konvert.jpeg"
-                         alt="Aplikasi konverter biner dan desimal"
-                         loading="lazy">
-                </div>
-
-                <div class="project-content">
-                    <span class="project-category">WEB APPLICATION</span>
-                    <h2>Konverter Biner–Desimal</h2>
-                    <p>
-                        Aplikasi web sederhana untuk mengonversi
-                        angka biner dan desimal secara otomatis.
-                    </p>
-
-                    <div class="project-footer">
-                        <span class="project-type">Web Project</span>
-                        <a class="project-link"
-                           href="https://itskyydev.github.io/convert"
-                           target="_blank"
-                           rel="noopener noreferrer">
-                            GitHub ↗
-                        </a>
-                    </div>
-                </div>
-            </article>
-
-            <!-- PROJECT 6 -->
-            <article class="project-card">
-                <div class="project-image">
-                    <img src="calc.jpeg"
-                         alt="Aplikasi Kalkulaor Sederhana"
-                         loading="lazy">
-                </div>
-
-                <div class="project-content">
-                    <span class="project-category">WEB APPLICATION</span>
-                    <h2>Kalkulator Sederhana</h2>
-                    <p>
-                        Aplikasi web sederhana untuk melakukan perhitungan matematika dasar.
-                    </p>
-
-                    <div class="project-footer">
-                        <span class="project-type">Web Project</span>
-                        <a class="project-link"
-                           href="https://itskyydev.github.io/Calculator"
-                           target="_blank"
-                           rel="noopener noreferrer">
-                            GitHub ↗
-                        </a>
-                    </div>
-                </div>
-            </article>
-
-        </section>
-
-        <footer class="site-footer">
-            <a href="index.html">← Back to home</a>
-            <p>© <span id="currentYear">2026</span> ItsKyyDev</p>
-        </footer>
+      <section class="about-strip" id="about">
+        <div><p class="eyebrow">02 — THE BUILDER</p><h2>CURIOUS BY DESIGN.<br><span class="gradient-text">ENGINEERED TO EXPLORE.</span></h2></div>
+        <p>I'm ItsKyyDev, a Computer Engineering student at PENS with an interest in understanding how technology works — from circuits and embedded devices to networks and software.</p>
+      </section>
     </main>
 
-    <script>
-        document.getElementById("currentYear").textContent =
-            new Date().getFullYear();
-    </script>
+    <footer class="footer">
+      <a class="brand" href="index.html">ITSKYY<span>DEV</span><i>.</i></a>
+      <span>© <span id="currentYear"></span> ITSKYYDEV — BUILT WITH CURIOSITY.</span>
+      <a href="https://github.com/ItsKyyDev" target="_blank" rel="noopener noreferrer">GITHUB ↗</a>
+    </footer>
+  </div>
+
+  <dialog class="project-dialog" id="projectDialog" aria-labelledby="dialogTitle">
+    <button class="dialog-close" type="button" aria-label="Close details">×</button>
+    <div class="dialog-image"><img id="dialogImage" src="" alt=""></div>
+    <div class="dialog-content">
+      <p class="eyebrow" id="dialogCategory"></p>
+      <h2 id="dialogTitle"></h2>
+      <p id="dialogDescription"></p>
+      <dl><div><dt>TOOLS / AREA</dt><dd id="dialogStack"></dd></div><div><dt>PROJECT TYPE</dt><dd id="dialogStatus"></dd></div></dl>
+      <a class="button button-primary dialog-link" id="dialogLink" href="#" target="_blank" rel="noopener noreferrer">OPEN PROJECT ↗</a>
+    </div>
+  </dialog>
 </body>
 </html>
